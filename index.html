@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <title>BY Hacked [SALM]</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      background: #080808;
+      overflow: hidden;
+      font-family: 'Tajawal', 'Arial', sans-serif;
+      position: relative;
+    }
+    .video-bg {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100vw; height: 100vh;
+      z-index: 1;
+      object-fit: cover;
+      filter: grayscale(0.2) brightness(0.7) blur(1px);
+    }
+    .overlay {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100vw; height: 100vh;
+      z-index: 2;
+      background: rgba(0,0,0,0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-align: center;
+    }
+    .title {
+      color: #fff;
+      font-size: 4vw;
+      font-weight: bold;
+      letter-spacing: 4px;
+      text-shadow: 0px 2px 20px #000, 0 0 15px #fff4;
+      margin-bottom: 1vw;
+      font-family: 'Tajawal', 'Arial Black', Arial, sans-serif;
+      direction: ltr;
+    }
+    .by-text {
+      color: #e53935;
+      font-size: 2vw;
+      font-weight: bold;
+      letter-spacing: 2px;
+      text-shadow: 0px 1px 8px #000, 0 0 7px #fff2;
+      margin-bottom: 2vw;
+      font-family: 'Tajawal', 'Arial Black', Arial, sans-serif;
+      direction: ltr;
+    }
+    .robot {
+      color: #fff;
+      font-size: 1.5vw;
+      margin-top: 2vw;
+      letter-spacing: 1.2px;
+      text-shadow: 0 1px 6px #000;
+      font-family: 'Tajawal', 'Arial', sans-serif;
+    }
+    @media (max-width:600px) {
+      .title { font-size: 8vw; }
+      .by-text { font-size: 4vw; }
+      .robot { font-size: 3vw; }
+    }
+  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <video id="bgvid" class="video-bg" src="https://rr1---sn-hgn7yn7e.googlevideo.com/videoplayback?expire=1754153201&ei=keyNaJ38N6y-kucPodX_yAQ&ip=193.160.80.231&id=o-AMw9foxg8jWE5Jz-M4axBwCbG-KOTeQSpD8vK7o-OPDg&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&bui=AY1jyLP2hYgeW2nWKoE7rMr9hdF99KFf51DmQDM8EvI53lOQyN-YMPayQuSWKG_GlYu4mCw2xOp5cS4e&vprv=1&svpuc=1&mime=video%2Fmp4&ns=PQn33epTl5LEcJZK0vjwRCIQ&rqh=1&cnr=14&ratebypass=yes&dur=63.065&lmt=1698420559944069&lmw=1&c=TVHTML5&sefc=1&txp=6308224&n=eywYnOPois9UEg&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cbui%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=AJfQdSswRgIhALOPN5fGpwbIjKjBjn0nL1XrgBUqbUIeTFhUOHuvdDQfAiEA2UePYf51UInK_McDj5NRy0Kds4fhxAN3Lgmpu3iqYDA%3D&rm=sn-gjo-cvn67e,sn-ab5ee776&rrc=79,104&fexp=24350590,24350737,24350827,24351316,24351318,24351528,24352157,24352220,24352460,24352468,24352517,24352519,24352540,24352559,24352568,24352574&req_id=73354012035fa3ee&cmsv=e&rms=rdu,au&redirect_counter=2&cms_redirect=yes&ipbypass=yes&met=1754131606,&mh=cN&mip=37.36.124.143&mm=29&mn=sn-hgn7yn7e&ms=rdu&mt=1754131271&mv=m&mvi=1&pl=20&lsparams=ipbypass,met,mh,mip,mm,mn,ms,mv,mvi,pl,rms&lsig=APaTxxMwRgIhALt1EMvXqh08O8IoGtvD8FINqHg_ap6a76KYhQDLVU0NAiEA6_6R-2T6r3pEuJe-_1C7uSlqQqfxxAHrQXnYKOcMoHA%3D" autoplay loop playsinline></video>
+  <div class="overlay">
+    <div class="title">BY Hacked [<span id="nameSpan">SALM</span>]</div>
+    <div class="by-text">تم تهكير السيرفر بنجاح</div>
+    <div class="robot">Welcome to the world of Mr. Robot...</div>
+  </div>
+  <script>
+    const vid = document.getElementById('bgvid');
+    vid.muted = false;
+    vid.volume = 1;
+    vid.play();
+
+    const nameSpan = document.getElementById('nameSpan');
+    let toggle = true;
+    setInterval(() => {
+      nameSpan.textContent = toggle ? 'SALM' :'CAR1' ;
+      toggle = !toggle;
+    }, 1000);
+  </script>
+</body>
+</html>
